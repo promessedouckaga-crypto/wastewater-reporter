@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wastewater Issue Reporter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html">
+        🚨 Wastewater Issues
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="report.html">Report Issue</a></li>
+          <li class="nav-item"><a class="nav-link" href="view.html">View Reports</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container my-5">
+    <div class="row">
+      <div class="col-md-8 mx-auto">
+        <!-- Hero Section -->
+        <div class="card border-0 shadow-sm mb-5">
+          <div class="card-body text-center py-5">
+            <h1 class="card-title mb-3">🌍 Wastewater Issue Reporter</h1>
+            <p class="card-text text-muted lead">
+              Help keep our community clean. Report wastewater issues, track their status, and ensure proper action is taken.
+            </p>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="row g-3 mb-5">
+          <!-- Report Issue Button -->
+          <div class="col-md-6">
+            <a href="report.html" class="btn btn-primary btn-lg w-100 d-flex align-items-center justify-content-center gap-2" style="min-height: 120px;">
+              <span style="font-size: 2rem;">📝</span>
+              <div class="text-start">
+                <div class="fw-bold">Report an Issue</div>
+                <small>Submit a new wastewater problem</small>
+              </div>
+            </a>
+          </div>
+
+          <!-- View Reports Button -->
+          <div class="col-md-6">
+            <a href="view.html" class="btn btn-success btn-lg w-100 d-flex align-items-center justify-content-center gap-2" style="min-height: 120px;">
+              <span style="font-size: 2rem;">📋</span>
+              <div class="text-start">
+                <div class="fw-bold">View Reports</div>
+                <small>Check status of all issues</small>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="row g-3">
+          <!-- How It Works -->
+          <div class="col-md-6">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-3">ℹ️ How It Works</h5>
+                <ol class="small">
+                  <li>Report a wastewater issue with details</li>
+                  <li>Issues are automatically prioritized</li>
+                  <li>Track status: Reported → In Progress → Resolved</li>
+                  <li>View all reports sorted by priority</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- Issue Types & Priority -->
+          <div class="col-md-6">
+            <div class="card border-0 shadow-sm h-100">
+              <div class="card-body">
+                <h5 class="card-title mb-3">🎯 Priority Levels</h5>
+                <div class="mb-2">
+                  <span class="badge bg-danger">High</span>
+                  <small class="ms-2">Pollution</small>
+                </div>
+                <div class="mb-2">
+                  <span class="badge bg-warning">Medium</span>
+                  <small class="ms-2">Leaks</small>
+                </div>
+                <div>
+                  <span class="badge bg-success">Low</span>
+                  <small class="ms-2">Odors, Blocked Drains</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

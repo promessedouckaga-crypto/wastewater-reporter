@@ -1,0 +1,390 @@
+/**
+ * WASTEWATER ISSUE REPORTER - Dark Modern Theme
+ * Sleek, modern dark aesthetic with neon accents
+ */
+
+:root {
+  --primary-color: #00d9ff;
+  --primary-dark: #0099cc;
+  --danger-color: #ff3366;
+  --success-color: #00ff99;
+  --warning-color: #ffaa00;
+  --info-color: #00d9ff;
+  --bg-dark: #0a0e27;
+  --bg-darker: #05070f;
+  --text-light: #e0e6ff;
+  --text-muted: #8899bb;
+  --card-bg: #1a1f3a;
+}
+
+* {
+  transition: all 0.2s ease;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  line-height: 1.6;
+  color: var(--text-light);
+  background-color: var(--bg-darker);
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(0, 217, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 51, 102, 0.05) 0%, transparent 50%);
+}
+
+/* Navbar Customization */
+.navbar {
+  background: linear-gradient(135deg, #1a1f3a 0%, #252d45 100%) !important;
+  box-shadow: 0 4px 20px rgba(0, 217, 255, 0.1);
+  border-bottom: 1px solid rgba(0, 217, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+  color: var(--primary-color) !important;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 217, 255, 0.3);
+}
+
+.nav-link {
+  color: var(--text-light) !important;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-color);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Card Styling */
+.card {
+  border-radius: 16px;
+  border: 1px solid rgba(0, 217, 255, 0.1) !important;
+  background-color: var(--card-bg) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.1) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 217, 255, 0.3) !important;
+  box-shadow: 0 16px 40px rgba(0, 217, 255, 0.2), inset 0 1px 1px rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Button Styling */
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 0.7rem 1.8rem;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 217, 255, 0.3);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: #000 !important;
+  border-color: var(--primary-color);
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0, 217, 255, 0.2);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
+  box-shadow: 0 8px 30px rgba(0, 217, 255, 0.4);
+  border-color: var(--primary-color);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, var(--success-color) 0%, #00cc77 100%);
+  color: #000 !important;
+  border-color: var(--success-color);
+  font-weight: 700;
+}
+
+.btn-success:hover {
+  box-shadow: 0 8px 30px rgba(0, 255, 153, 0.4);
+}
+
+.btn-outline-secondary {
+  color: var(--text-light) !important;
+  border-color: var(--text-muted) !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: rgba(0, 217, 255, 0.1);
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+.btn-outline-danger {
+  color: var(--danger-color) !important;
+  border-color: var(--danger-color) !important;
+}
+
+.btn-outline-danger:hover {
+  background-color: rgba(255, 51, 102, 0.1);
+  box-shadow: 0 4px 15px rgba(255, 51, 102, 0.3);
+}
+
+/* Form Elements */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: rgba(26, 31, 58, 0.7);
+  color: var(--text-light);
+}
+
+.form-control::placeholder {
+  color: var(--text-muted);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary-color);
+  background-color: rgba(26, 31, 58, 0.9);
+  box-shadow: 0 0 0 0.3rem rgba(0, 217, 255, 0.2);
+  color: var(--text-light);
+}
+
+.form-label {
+  color: var(--text-light);
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* Badge Styling */
+.badge {
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Hero Section */
+.card-body.py-5 {
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.1) 0%, rgba(255, 51, 102, 0.1) 100%);
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  color: var(--text-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-body.py-5::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0, 217, 255, 0.1) 0%, transparent 70%);
+  animation: float 15s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(30px, -30px); }
+}
+
+.card-body.py-5 > * {
+  position: relative;
+  z-index: 1;
+}
+
+.card-body.py-5 .text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Toast Styling */
+.toast-container {
+  z-index: 1100;
+}
+
+.toast {
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  background-color: var(--card-bg) !important;
+}
+
+.bg-success {
+  background-color: var(--success-color) !important;
+}
+
+.bg-danger {
+  background-color: var(--danger-color) !important;
+}
+
+/* Stats Cards */
+.card .display-6 {
+  font-weight: 700;
+  line-height: 1;
+  color: var(--primary-color);
+  text-shadow: 0 0 10px rgba(0, 217, 255, 0.3);
+}
+
+/* Action Buttons Grid */
+.btn-lg.w-100 {
+  border-radius: 16px;
+  padding: 1.5rem !important;
+  font-size: 1.1rem;
+  background: linear-gradient(135deg, rgba(0, 217, 255, 0.15) 0%, rgba(255, 51, 102, 0.15) 100%);
+  border: 2px solid rgba(0, 217, 255, 0.2);
+  color: var(--text-light) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .btn-lg {
+    padding: 0.75rem 1.25rem !important;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+}
+
+/* Accessibility - Focus States */
+.btn:focus,
+.form-control:focus,
+.form-select:focus,
+a:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Animation for cards on load */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 5px rgba(0, 217, 255, 0.5); }
+  50% { text-shadow: 0 0 15px rgba(0, 217, 255, 0.8); }
+}
+
+.card {
+  animation: fadeInUp 0.5s ease;
+}
+
+/* Photo Preview */
+.img-thumbnail {
+  border-radius: 12px;
+  border: 2px solid rgba(0, 217, 255, 0.2);
+  background-color: var(--card-bg);
+}
+
+/* Empty State */
+#emptyState {
+  color: var(--text-muted);
+}
+
+/* Status and Priority specific colors */
+.bg-danger {
+  background: linear-gradient(135deg, #ff3366 0%, #cc1a4d 100%) !important;
+  box-shadow: 0 4px 15px rgba(255, 51, 102, 0.3);
+}
+
+.bg-warning {
+  background: linear-gradient(135deg, #ffaa00 0%, #cc8800 100%) !important;
+  color: #000 !important;
+  box-shadow: 0 4px 15px rgba(255, 170, 0, 0.3);
+}
+
+.bg-success {
+  background: linear-gradient(135deg, #00ff99 0%, #00cc77 100%) !important;
+  color: #000 !important;
+  box-shadow: 0 4px 15px rgba(0, 255, 153, 0.3);
+}
+
+.bg-info {
+  background: linear-gradient(135deg, #00d9ff 0%, #0099cc 100%) !important;
+  color: #000 !important;
+  box-shadow: 0 4px 15px rgba(0, 217, 255, 0.3);
+}
+
+.bg-primary {
+  background: linear-gradient(135deg, #00d9ff 0%, #0099cc 100%) !important;
+  box-shadow: 0 4px 15px rgba(0, 217, 255, 0.3);
+}
+
+/* Text truncation for long descriptions */
+.card-text {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  color: var(--text-muted);
+}
+
+.card-title {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+/* Small text styling */
+small {
+  color: var(--text-muted);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 217, 255, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 217, 255, 0.5);
+}
